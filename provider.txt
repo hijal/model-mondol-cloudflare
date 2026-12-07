@@ -1,0 +1,229 @@
+================================================================
+FREE LLM API PROVIDERS (models.dev e listed) — account + API key
+diye free model use kora jabe emon provider list
+Banano date: 2026-09-04 | Source: models.dev/providers + freellm.net + provider docs
+================================================================
+
+NOTE:
+- Free tier / rate limit ghono ghono bodlay. Use korar age provider-er
+  nijer pricing/limits page dekhe nio.
+- "No card" = credit card chhara sign up kora jay.
+- models.dev-e provider-er `id` (npm/env) diye opencode, Cline, Roo,
+  Vercel AI SDK ityadi te configure kora jay.
+
+
+================================================================
+TIER 1 — GENUINELY FREE MODELS, NO CREDIT CARD
+================================================================
+
+1) Google AI Studio (Gemini API)
+   models.dev id : google  (env: GOOGLE_GENERATIVE_AI_API_KEY)
+   Signup        : aistudio.google.com  (Google account, no card)
+   Free models   : Gemini 2.5 Flash, 2.5 Flash-Lite, 2.0 Flash,
+                   Gemma 3 / 3n
+   Limits        : ~5-15 RPM, ~250-1500 req/day (model bhede)
+   Note          : Free tier-e data training-e use hote pare.
+
+2) Groq
+   models.dev id : groq  (env: GROQ_API_KEY)
+   Signup        : console.groq.com  (no card)
+   Free models   : Llama 3.3 70B, Llama 3.1 8B, DeepSeek-R1-Distill,
+                   Qwen 3 32B, Kimi K2, GPT-OSS 20B/120B, Whisper
+   Limits        : ~30 RPM, ~1000-14400 req/day, daily token cap
+   Note          : Fastest free inference (LPU hardware).
+
+3) Cerebras
+   models.dev id : cerebras  (env: CEREBRAS_API_KEY)
+   Signup        : cloud.cerebras.ai  (no card)
+   Free models   : Llama 3.3 70B, Llama 3.1 8B, Qwen 3 235B/32B,
+                   GPT-OSS 120B
+   Limits        : ~1M tokens/day, 30 RPM
+   Note          : Very high tokens/sec.
+
+4) Mistral (La Plateforme)
+   models.dev id : mistral  (env: MISTRAL_API_KEY)
+   Signup        : console.mistral.ai — "Experiment" plan (no card,
+                   phone number verify lage)
+   Free models   : Mistral Large, Small, Codestral, Devstral,
+                   Pixtral, Ministral — kach kachi sob model
+   Limits        : ~1 RPS, ~500k-1B tokens/month
+   Note          : Free tier data training-e use hoy.
+
+5) OpenRouter (gateway)
+   models.dev id : openrouter  (env: OPENROUTER_API_KEY)
+   Signup        : openrouter.ai  (no card)
+   Free models   : ":free" suffix wala 50+ model — DeepSeek V3/R1,
+                   Llama 3.3, Qwen 3, Gemini 2.0 Flash exp,
+                   Mistral, GLM, Kimi ityadi
+   Limits        : 20 RPM, 50 req/day (life-time $10 top-up korle
+                   1000 req/day)
+
+6) GitHub Models
+   models.dev id : github-models  (env: GITHUB_TOKEN)
+   Signup        : github.com/marketplace/models — GitHub account +
+                   Personal Access Token (no card)
+   Free models   : GPT-4o / 4.1 / o-series (low tier), Llama 3.3,
+                   Phi-4, Mistral, DeepSeek, Grok (playground tier)
+   Limits        : tier bhede 15 RPM, 150-1000 req/day, low token cap
+   Note          : Dev/experiment er jonno, production noy.
+
+7) Cloudflare Workers AI
+   models.dev id : cloudflare-workers-ai  (env: CLOUDFLARE_API_TOKEN
+                   + CLOUDFLARE_ACCOUNT_ID)
+   Signup        : dash.cloudflare.com  (no card for free allocation)
+   Free models   : Llama 3.1/3.3, Qwen, Mistral, Gemma, DeepSeek,
+                   Whisper, embeddings, flux (image)
+   Limits        : 10,000 "neurons"/day free, taar por paid
+
+8) Cohere
+   models.dev id : cohere  (env: COHERE_API_KEY)
+   Signup        : dashboard.cohere.com — "Trial" key (no card)
+   Free models   : Command A / R+ / R / R7B, Embed, Rerank
+   Limits        : 20 RPM, 1000 req/month (trial), non-commercial
+
+9) Z.ai / Zhipu GLM
+   models.dev id : zhipuai  (env: ZHIPU_API_KEY) / z-ai
+   Signup        : z.ai / open.bigmodel.cn  (no card)
+   Free models   : GLM-4.5-Flash, GLM-4-Flash, GLM-4V-Flash
+   Limits        : rate limited, generous free quota
+
+10) NVIDIA (build.nvidia.com / NIM)
+   models.dev id : nvidia  (env: NVIDIA_API_KEY)
+   Signup        : build.nvidia.com  (no card; free credits on signup)
+   Free models   : Nemotron, Llama 3.1/3.3, DeepSeek-R1, Qwen,
+                   Mistral, Kimi ityadi (100s of models)
+   Limits        : ~40 req/min hosted; credits shesh hole nijer GPU
+                   te NIM container cholabe
+   Note          : "Trial use only — confidential data dio na"
+
+11) Hugging Face Inference
+   models.dev id : huggingface  (env: HF_TOKEN)
+   Signup        : huggingface.co  (no card)
+   Free models   : Serverless inference — 100s of open models
+   Limits        : monthly credit (~$0.10 free), tarpor rate limit
+
+12) SambaNova Cloud
+   models.dev id : sambanova  (env: SAMBANOVA_API_KEY)
+   Signup        : cloud.sambanova.ai  (no card)
+   Free models   : Llama 3.1/3.3, DeepSeek-R1, Qwen 3, Whisper
+   Limits        : free developer tier, low RPM
+
+13) Scaleway Generative APIs
+   models.dev id : scaleway  (env: SCALEWAY_API_KEY)
+   Signup        : console.scaleway.com  (card lage account e, kintu
+                   free beta tokens ache)
+   Free models   : Llama, Mistral, Qwen, DeepSeek, Pixtral
+
+14) OVHcloud AI Endpoints
+   models.dev id : ovhcloud
+   Signup        : endpoints.ai.cloud.ovh.net  (free beta, no card)
+   Free models   : Llama, Mistral, Mixtral, Qwen, CodeLlama
+
+15) Chutes
+   models.dev id : chutes  (env: CHUTES_API_KEY)
+   Signup        : chutes.ai  (no card)
+   Free models   : DeepSeek, Llama, Qwen ityadi (decentralized)
+   Limits        : free tier daily quota (chhoto)
+
+16) Alibaba Model Studio (DashScope) — international
+   models.dev id : alibaba  (env: DASHSCOPE_API_KEY)
+   Signup        : bailian.console.alibabacloud.com
+   Free models   : Qwen-Max/Plus/Turbo, Qwen3, QwQ — signup e
+                   1M free tokens per model, 180 din
+   Limits        : token quota based
+
+
+================================================================
+TIER 2 — FREE SIGNUP CREDIT (card lagte pare) + 1-2 free model
+================================================================
+
+17) OpenCode Zen
+   models.dev id : opencode  (env: OPENCODE_API_KEY)
+   free models   : Big Pickle, Grok Code (promo), Nemotron free,
+                   MiMo, Ling, Nemotron Lightning
+   Note          : free model = prompt/completion training e use hoy
+
+18) Together AI
+   models.dev id : togetherai  (env: TOGETHER_API_KEY)
+   free model    : Llama 3.3 70B Instruct Turbo Free + $1 signup credit
+
+19) Vercel AI Gateway
+   models.dev id : vercel  (env: AI_GATEWAY_API_KEY)
+   free          : ~$5 free credit / month, 100+ model proxy
+
+20) Fireworks AI       — togetherai-style, $1 signup credit
+   models.dev id : fireworks-ai  (env: FIREWORKS_API_KEY)
+
+21) DeepInfra          — signup free credit, tarpor cheap pay-go
+   models.dev id : deepinfra  (env: DEEPINFRA_API_KEY)
+
+22) Novita AI          — $0.5-$10 signup credit
+   models.dev id : novita  (env: NOVITA_API_KEY)
+
+23) Nebius AI Studio   — free trial credit (EU)
+   models.dev id : nebius
+
+24) Hyperbolic         — signup credit, cheap open models
+   models.dev id : hyperbolic  (env: HYPERBOLIC_API_KEY)
+
+25) xAI (Grok)         — maase maase $25-$150 free credit (team/console
+                         bhede), grok-code promo periods
+   models.dev id : xai  (env: XAI_API_KEY)
+
+26) DeepSeek           — no ongoing free tier, kintu off-peak e
+                         50-75% discount; signup e maje maje credit
+   models.dev id : deepseek  (env: DEEPSEEK_API_KEY)
+
+
+================================================================
+KONO FREE TIER NEI (reference — eigula te free model asha koro na)
+================================================================
+- Anthropic (Claude API)        id: anthropic
+- OpenAI (API)                  id: openai   (mmaje $5 signup credit
+                                 chhilo, ekhon prai nei)
+- Google Vertex AI              id: google-vertex  (GCP $300 trial)
+- Azure OpenAI                  id: azure
+- Amazon Bedrock               id: amazon-bedrock
+- Perplexity API               id: perplexity
+
+
+================================================================
+EXTRA — freellm.net/providers theke (models.dev-e nao thakte pare)
+================================================================
+Ei gula "permanent free" tier claim kore, no card (jekhane bola nei):
+
+27) NVIDIA NIM            126 free models, 40 RPM, no daily cap
+                          build.nvidia.com/settings/api-keys
+28) Ollama Cloud          13 free models, permanent free
+                          ollama.com/settings/keys
+29) ModelScope (Alibaba)  59 free models, permanent free
+                          modelscope.cn/my/myaccesstoken
+30) LLM7.io               16 free models, no signup even (token.llm7.io)
+31) Kilo Code (gateway)   12 free models, quota based, kilo.ai
+32) Cline (gateway)       4 free models, cline.bot
+33) SiliconFlow           few free models, cloud.siliconflow.cn
+34) Aion Labs             7 free models, aionlabs.ai
+35) Glhf.chat             2 free models, glhf.chat
+36) Agnes AI              5 free models, platform.agnes-ai.com
+37) Nscale                2 free models, console.nscale.com
+38) AI21 Labs             2 free models (Jamba), studio.ai21.com
+39) Nebius AI Studio      1 free model, studio.nebius.com
+
+freellm.net summary counts (2026):
+- NVIDIA NIM 126 | ModelScope 59 | Cloudflare 40 | OpenRouter ~35
+- Google Gemini 17 (card verify lage, charge hoy na)
+- GitHub Models 16 | LLM7 16 | OVHcloud 14 | Ollama Cloud 13
+- OpenCode Zen 13 | Groq 12 | Mistral 12 | Cohere 12
+- Hugging Face 7 | Cerebras 6 | SambaNova 4 | Z.ai 4 | DeepSeek 2
+
+
+================================================================
+QUICK PICK (coding agent er jonno, quality + free)
+================================================================
+1. Google Gemini 2.5 Flash   — best all-round free, boro context
+2. Groq (Kimi K2 / GPT-OSS 120B) — fastest
+3. Cerebras (Qwen 3 235B)    — boro model, free, fast
+4. OpenRouter :free (DeepSeek V3) — variety
+5. Mistral (Codestral / Devstral) — code-specific free
+
+================================================================

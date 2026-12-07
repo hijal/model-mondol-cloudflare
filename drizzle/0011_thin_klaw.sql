@@ -1,0 +1,1 @@
+ALTER TABLE `models` ADD `price_override` integer DEFAULT false NOT NULL;

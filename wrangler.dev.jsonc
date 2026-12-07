@@ -1,0 +1,6 @@
+{
+	"$schema": "node_modules/wrangler/config-schema.json",
+	"name": "model-mondol-dev",
+	"compatibility_date": "2026-11-20",
+	"compatibility_flags": ["nodejs_compat"]
+}

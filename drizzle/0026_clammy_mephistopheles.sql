@@ -1,0 +1,1 @@
+ALTER TABLE `combos` ADD `mode` text DEFAULT 'failover' NOT NULL;

@@ -1,0 +1,1 @@
+ALTER TABLE `request_logs` ADD `kept_fields` text;

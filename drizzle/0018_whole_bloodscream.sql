@@ -1,0 +1,1 @@
+ALTER TABLE `combo_targets` ADD `purpose` text;

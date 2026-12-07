@@ -1,0 +1,1 @@
+ALTER TABLE `request_logs` ADD `trimmed_tool_chars` integer;
